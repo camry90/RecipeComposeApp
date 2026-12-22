@@ -49,9 +49,11 @@ class FavoritesDataStoreTest {
 
     @Test
     fun favoritesFlowEmitsUpdatesReactively() = runTest {
-        manager.addFavorite(42)
-
         manager.getFavoriteIdsFlow().test {
+            assertFalse(awaitItem().contains("42"))
+
+            manager.addFavorite(42)
+
             val loaded = awaitItem()
             assertTrue(loaded.contains("42"))
         }

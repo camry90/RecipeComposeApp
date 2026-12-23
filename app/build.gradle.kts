@@ -100,6 +100,8 @@ dependencies {
     androidTestImplementation(libs.mockk.android)
     androidTestImplementation(libs.androidx.test.runner)
     androidTestImplementation(libs.androidx.test.rules)
+    androidTestImplementation(libs.kaspresso)
+    androidTestImplementation(libs.kaspresso.compose)
     androidTestImplementation(libs.mockwebserver)
     androidTestImplementation(libs.room.testing)
     androidTestImplementation(libs.hilt.android.testing)

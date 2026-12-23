@@ -43,7 +43,7 @@ fun CategoriesContent(
     onCategoryClick: (Int, String, String) -> Unit,
     modifier: Modifier = Modifier,
 ) {
-    Column(modifier = modifier) {
+    Column(modifier = modifier.testTag("categories_screen")) {
         ScreenHeader(
             imagePainter = painterResource(R.drawable.categories_header),
             contentDescription = "Categories",
@@ -73,6 +73,7 @@ fun CategoriesContent(
 
             else -> {
                 LazyVerticalGrid(
+                    modifier = Modifier.testTag("categories_grid"),
                     columns = GridCells.Fixed(CATEGORIES_COLUMNS),
                     contentPadding = PaddingValues(Dimens.paddingSmall),
                     verticalArrangement = Arrangement.spacedBy(Dimens.paddingSmall),

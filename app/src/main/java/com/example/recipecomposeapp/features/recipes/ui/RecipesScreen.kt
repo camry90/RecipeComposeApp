@@ -38,7 +38,7 @@ fun RecipesContent(
     onRecipeClick: (Int, RecipeUiModel) -> Unit,
     modifier: Modifier = Modifier
 ) {
-    Column(modifier = modifier.fillMaxSize()) {
+    Column(modifier = modifier.fillMaxSize().testTag("recipes_screen")) {
         ScreenHeader(
             imagePainter = uiState.categoryImageUrl,
             contentDescription = "Recipes",

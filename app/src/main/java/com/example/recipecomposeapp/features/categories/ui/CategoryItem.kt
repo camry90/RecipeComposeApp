@@ -11,6 +11,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
 import coil.compose.AsyncImage
 import com.example.recipecomposeapp.DESCRIPTIONS_MAX_LINES
@@ -28,6 +29,7 @@ fun CategoryItem(
     Card(
         onClick = onClick,
         modifier = modifier
+            .testTag("category_item")
             .fillMaxWidth()
             .padding(Dimens.paddingSmall),
         shape = RoundedCornerShape(Dimens.shapeRadiusCard),
